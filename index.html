@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — AgentHub</title>
+    <meta
+      name="description"
+      content="AgentHub Privacy Policy — how we collect, use, and protect your information, including LinkedIn integration data."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ---------- Brand tokens (AgentHub) ---------- */
+      :root {
+        --ink: #090914;
+        --purple: #6d3df5;
+        --purple-light: #e8e4ff;
+        --purple-dark: #5527d6;
+        --green: #16b981;
+        --green-light: #e1f8f1;
+        --orange: #ff7a35;
+        --orange-light: #fff0e7;
+
+        --text: #1a1a2e;
+        --text-muted: #646486;
+        --text-faint: #a6a6c0;
+        --border: #ececf3;
+        --bg: #f8f7fc;
+        --surface: #ffffff;
+
+        --font-sans:
+          "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        --radius: 16px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-sans);
+        color: var(--text);
+        background: var(--bg);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--purple);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      img,
+      svg {
+        display: block;
+      }
+
+      /* ---------- Top brand bar ---------- */
+      .topbar {
+        background: var(--ink);
+        padding: 18px 24px;
+      }
+      .topbar-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .brand svg {
+        width: 28px;
+        height: 24px;
+        flex: none;
+      }
+      .brand-word {
+        font-weight: 800;
+        font-size: 22px;
+        letter-spacing: -0.02em;
+        color: #fff;
+      }
+      .brand-word span {
+        color: var(--purple);
+      }
+      .topbar a.back {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .topbar a.back:hover {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: var(--ink);
+        padding: 56px 24px 72px;
+      }
+      .hero-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+      }
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(109, 61, 245, 0.18);
+        color: #c9b8ff;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        padding: 6px 14px;
+        border-radius: 999px;
+        margin-bottom: 18px;
+      }
+      .hero h1 {
+        color: #fff;
+        font-size: clamp(32px, 5vw, 48px);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        margin: 0 0 14px;
+      }
+      .hero p {
+        color: rgba(255, 255, 255, 0.65);
+        font-size: 16px;
+        max-width: 640px;
+        line-height: 1.6;
+        margin: 0 0 22px;
+      }
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .hero-meta span {
+        background: rgba(255, 255, 255, 0.08);
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 13px;
+        font-weight: 600;
+        padding: 7px 14px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .hero-meta strong {
+        color: #fff;
+        font-weight: 700;
+      }
+
+      /* ---------- Layout ---------- */
+      .page {
+        max-width: 1120px;
+        margin: -40px auto 0;
+        padding: 0 24px 80px;
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        gap: 32px;
+        align-items: start;
+      }
+
+      /* ---------- Sidebar / TOC ---------- */
+      .toc {
+        position: sticky;
+        top: 24px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 20px;
+        max-height: calc(100vh - 48px);
+        overflow-y: auto;
+      }
+      .toc h2 {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--text-faint);
+        margin: 0 0 12px;
+      }
+      .toc ol {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      .toc a {
+        display: block;
+        color: var(--text-muted);
+        font-size: 13.5px;
+        font-weight: 600;
+        padding: 7px 10px;
+        border-radius: 9px;
+        text-decoration: none;
+        transition:
+          background 0.15s ease,
+          color 0.15s ease;
+      }
+      .toc a:hover {
+        background: var(--purple-light);
+        color: var(--purple-dark);
+      }
+      .toc a.active {
+        background: var(--purple-light);
+        color: var(--purple-dark);
+      }
+
+      /* ---------- Content ---------- */
+      .content {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 44px 48px;
+      }
+      .intro-note {
+        background: var(--purple-light);
+        border-radius: 12px;
+        padding: 16px 18px;
+        font-size: 14.5px;
+        color: var(--purple-dark);
+        line-height: 1.6;
+        margin-bottom: 40px;
+      }
+
+      section.policy-section {
+        scroll-margin-top: 24px;
+        padding-top: 36px;
+        border-top: 1px solid var(--border);
+      }
+      section.policy-section:first-of-type {
+        padding-top: 0;
+        border-top: none;
+      }
+
+      .policy-section h2 {
+        font-size: 21px;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        margin: 0 0 14px;
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+      }
+      .policy-section h2 .num {
+        color: var(--purple);
+      }
+      .policy-section h3 {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--ink);
+        margin: 24px 0 10px;
+      }
+      .policy-section p {
+        font-size: 15px;
+        line-height: 1.75;
+        color: var(--text);
+        margin: 0 0 14px;
+      }
+      .policy-section ul,
+      .policy-section ol.steps {
+        margin: 0 0 14px;
+        padding-left: 22px;
+      }
+      .policy-section li {
+        font-size: 15px;
+        line-height: 1.75;
+        color: var(--text);
+        margin-bottom: 6px;
+      }
+      .policy-section ul {
+        list-style: disc;
+      }
+      .policy-section ol.steps {
+        list-style: decimal;
+      }
+
+      .no-list {
+        list-style: none !important;
+        padding-left: 0 !important;
+      }
+      .no-list li {
+        position: relative;
+        padding-left: 18px;
+      }
+      .no-list li::before {
+        content: "—";
+        position: absolute;
+        left: 0;
+        color: var(--text-faint);
+      }
+
+      footer.page-footer {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 28px 24px 60px;
+        text-align: center;
+        color: var(--text-faint);
+        font-size: 13px;
+      }
+
+      .mobile-toc {
+        display: none;
+      }
+
+      /* ---------- Back to top ---------- */
+      .back-to-top {
+        position: fixed;
+        bottom: 28px;
+        right: 28px;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: var(--purple);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 24px rgba(109, 61, 245, 0.35);
+        border: none;
+        cursor: pointer;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(8px);
+        transition:
+          opacity 0.2s ease,
+          transform 0.2s ease;
+      }
+      .back-to-top.visible {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+      .back-to-top svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 860px) {
+        .page {
+          grid-template-columns: 1fr;
+          margin-top: -28px;
+        }
+        .toc {
+          display: none;
+        }
+        .mobile-toc {
+          display: block;
+          background: var(--surface);
+          border: 1px solid var(--border);
+          border-radius: var(--radius);
+          margin-bottom: 20px;
+        }
+        .mobile-toc summary {
+          cursor: pointer;
+          list-style: none;
+          padding: 16px 18px;
+          font-weight: 700;
+          font-size: 14px;
+          color: var(--ink);
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+        }
+        .mobile-toc summary::-webkit-details-marker {
+          display: none;
+        }
+        .mobile-toc ol {
+          list-style: none;
+          margin: 0;
+          padding: 0 18px 16px;
+          display: flex;
+          flex-direction: column;
+          gap: 2px;
+        }
+        .mobile-toc a {
+          display: block;
+          color: var(--text-muted);
+          font-size: 13.5px;
+          font-weight: 600;
+          padding: 6px 0;
+          text-decoration: none;
+        }
+        .content {
+          padding: 28px 22px;
+        }
+        .hero {
+          padding: 44px 20px 64px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .topbar {
+          padding: 14px 16px;
+        }
+        .topbar-inner {
+          flex-wrap: wrap;
+          gap: 8px;
+        }
+        .brand svg {
+          width: 24px;
+          height: 20px;
+        }
+        .brand-word {
+          font-size: 18px;
+        }
+        .topbar a.back {
+          font-size: 13px;
+        }
+        .hero {
+          padding: 32px 16px 48px;
+        }
+        .hero p {
+          font-size: 14.5px;
+        }
+        .hero-meta span {
+          font-size: 12px;
+          padding: 6px 12px;
+        }
+        .page {
+          padding: 0 16px 60px;
+          gap: 20px;
+        }
+        .content {
+          padding: 22px 16px;
+        }
+        .intro-note {
+          padding: 14px 16px;
+          font-size: 14px;
+          margin-bottom: 28px;
+        }
+        .policy-section h2 {
+          font-size: 18px;
+          flex-wrap: wrap;
+        }
+        .policy-section h3 {
+          font-size: 15px;
+        }
+        .policy-section p,
+        .policy-section li {
+          font-size: 14px;
+        }
+        .policy-section ul,
+        .policy-section ol.steps {
+          padding-left: 18px;
+        }
+        .back-to-top {
+          bottom: 18px;
+          right: 16px;
+          width: 40px;
+          height: 40px;
+        }
+        footer.page-footer {
+          padding: 24px 16px 48px;
+          font-size: 12.5px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <span class="brand">
+          <svg
+            viewBox="0 0 46 39"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M17.25 1.91667C18.6875 13.8958 22.5208 17.7292 34.5 19.1667C22.5208 20.6042 18.6875 24.4375 17.25 36.4167C15.8125 24.4375 11.9792 20.6042 0 19.1667C11.9792 17.7292 15.8125 13.8958 17.25 1.91667Z"
+              fill="#6D3DF5"
+            />
+            <path
+              d="M37.375 1.4375C38.0458 6.80417 39.675 8.43333 45.0417 9.10417C39.675 9.775 38.0458 11.4042 37.375 16.7708C36.7042 11.4042 35.075 9.775 29.7083 9.10417C35.075 8.43333 36.7042 6.80417 37.375 1.4375Z"
+              fill="#8B4DFF"
+            />
+          </svg>
+          <span class="brand-word">Agent<span>Hub</span></span>
+        </span>
+        <a class="back" href="https://agenthub-eight-inky.vercel.app/">Back to AgentHub</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="hero-inner">
+        <span class="hero-eyebrow">Legal</span>
+        <h1>Privacy Policy</h1>
+        <p>
+          This policy explains how AgentHub collects, uses, and protects your
+          information — including information accessed through third-party
+          integrations such as LinkedIn.
+        </p>
+        <div class="hero-meta">
+          <span><strong>Effective Date:</strong>&nbsp;December 19, 2026</span>
+          <span><strong>Last Updated:</strong>&nbsp;December 19, 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="page">
+      <nav class="toc" aria-label="Table of contents">
+        <h2>On this page</h2>
+        <ol id="toc-list">
+          <li><a href="#section-1">1. Introduction</a></li>
+          <li><a href="#section-2">2. Information We Collect</a></li>
+          <li><a href="#section-3">3. How We Use Information</a></li>
+          <li>
+            <a href="#section-4">4. LinkedIn Integration & Data Protection</a>
+          </li>
+          <li>
+            <a href="#section-5">5. Third-Party Services & Data Sharing</a>
+          </li>
+          <li><a href="#section-6">6. AI Processing</a></li>
+          <li><a href="#section-7">7. Data Retention</a></li>
+          <li><a href="#section-8">8. User Rights & Privacy Choices</a></li>
+          <li>
+            <a href="#section-9">9. LinkedIn Disconnection & Withdrawal</a>
+          </li>
+          <li><a href="#section-10">10. Account & Data Deletion</a></li>
+          <li><a href="#section-11">11. Information Security</a></li>
+          <li><a href="#section-12">12. International Data Transfers</a></li>
+          <li><a href="#section-13">13. Cookies & Similar Technologies</a></li>
+          <li><a href="#section-14">14. Third-Party Websites & Services</a></li>
+          <li><a href="#section-15">15. Children's Privacy</a></li>
+        </ol>
+      </nav>
+
+      <main class="content">
+        <details class="mobile-toc">
+          <summary>On this page ▾</summary>
+          <ol>
+            <li><a href="#section-1">1. Introduction</a></li>
+            <li><a href="#section-2">2. Information We Collect</a></li>
+            <li><a href="#section-3">3. How We Use Information</a></li>
+            <li>
+              <a href="#section-4">4. LinkedIn Integration & Data Protection</a>
+            </li>
+            <li>
+              <a href="#section-5">5. Third-Party Services & Data Sharing</a>
+            </li>
+            <li><a href="#section-6">6. AI Processing</a></li>
+            <li><a href="#section-7">7. Data Retention</a></li>
+            <li><a href="#section-8">8. User Rights & Privacy Choices</a></li>
+            <li>
+              <a href="#section-9">9. LinkedIn Disconnection & Withdrawal</a>
+            </li>
+            <li><a href="#section-10">10. Account & Data Deletion</a></li>
+            <li><a href="#section-11">11. Information Security</a></li>
+            <li><a href="#section-12">12. International Data Transfers</a></li>
+            <li>
+              <a href="#section-13">13. Cookies & Similar Technologies</a>
+            </li>
+            <li>
+              <a href="#section-14">14. Third-Party Websites & Services</a>
+            </li>
+            <li><a href="#section-15">15. Children's Privacy</a></li>
+          </ol>
+        </details>
+
+        <p class="intro-note">
+          AgentHub ("we", "our", "us", or "the Platform") is an AI-powered
+          technology platform that enables users to connect with, create,
+          manage, and utilize AI agents and automated services. This policy
+          applies to all users of AgentHub, including users who connect their
+          LinkedIn accounts to the platform.
+        </p>
+
+        <section class="policy-section" id="section-1">
+          <h2><span class="num">1.</span> Introduction</h2>
+          <p>
+            AgentHub ("we", "our", "us", or "the Platform") is an AI-powered
+            technology platform that enables users to connect with, create,
+            manage, and utilize AI agents and automated services.
+          </p>
+          <p>
+            We are committed to protecting the privacy and personal information
+            of our users. This Privacy Policy explains how AgentHub collects,
+            accesses, uses, processes, stores, shares, and deletes personal
+            information, including information accessed through third-party
+            integrations such as LinkedIn.
+          </p>
+          <p>
+            This policy applies to all users of AgentHub, including users who
+            connect their LinkedIn accounts to the platform.
+          </p>
+          <p>
+            By using AgentHub, you acknowledge that you have read this Privacy
+            Policy. Where consent is legally required, we will request your
+            consent separately before processing the relevant information.
+          </p>
+        </section>
+
+        <section class="policy-section" id="section-2">
+          <h2><span class="num">2.</span> Information We Collect</h2>
+          <p>
+            AgentHub collects only information reasonably necessary to provide
+            its services and authorized functionality.
+          </p>
+
+          <h3>2.1 Account Information</h3>
+          <p>When you register or use AgentHub, we may collect:</p>
+          <ul>
+            <li>Full name.</li>
+            <li>Email address.</li>
+            <li>Username.</li>
+            <li>Account authentication information.</li>
+            <li>Account preferences and settings.</li>
+            <li>Other information voluntarily provided by you.</li>
+          </ul>
+
+          <h3>2.2 LinkedIn Information</h3>
+          <p>
+            When you voluntarily connect your LinkedIn account to AgentHub, we
+            may access information through LinkedIn's official APIs, subject to
+            the permissions granted and approved by LinkedIn.
+          </p>
+          <p>
+            Depending on the specific API permissions available to our
+            application, this may include:
+          </p>
+          <ul>
+            <li>LinkedIn member name.</li>
+            <li>Basic profile information.</li>
+            <li>LinkedIn member identifier.</li>
+            <li>Email address, where specifically authorized.</li>
+            <li>
+              Other LinkedIn information expressly permitted by the approved API
+              permissions.
+            </li>
+          </ul>
+          <p>AgentHub does not request or collect your LinkedIn password.</p>
+          <p>
+            LinkedIn authentication and authorization are handled through
+            LinkedIn's authorized authentication process.
+          </p>
+          <p>
+            We do not access LinkedIn information without the necessary
+            authorization from the user.
+          </p>
+
+          <h3>2.3 Technical and Usage Information</h3>
+          <p>We may collect limited technical information, including:</p>
+          <ul>
+            <li>IP address.</li>
+            <li>Browser and device information.</li>
+            <li>Operating system.</li>
+            <li>Login and access timestamps.</li>
+            <li>Application usage information.</li>
+            <li>Technical diagnostics and error logs.</li>
+          </ul>
+
+          <h3>2.4 User-Provided Information</h3>
+          <p>
+            Information, documents, prompts, instructions, and other content
+            that you voluntarily submit to AgentHub may be processed to provide
+            the services you request.
+          </p>
+        </section>
+
+        <section class="policy-section" id="section-3">
+          <h2><span class="num">3.</span> How We Use Information</h2>
+          <p>We use collected information for the following purposes:</p>
+          <ol class="steps">
+            <li>Creating and managing user accounts.</li>
+            <li>Providing access to AgentHub services and features.</li>
+            <li>Authenticating users and maintaining account security.</li>
+            <li>Enabling authorized third-party integrations.</li>
+            <li>Processing user instructions and requests.</li>
+            <li>Supporting AI-powered workflows and automation.</li>
+            <li>Maintaining platform functionality and performance.</li>
+            <li>Providing customer support.</li>
+            <li>
+              Preventing unauthorized access, misuse, and fraudulent activity.
+            </li>
+            <li>Complying with applicable legal obligations.</li>
+          </ol>
+          <p>
+            We do not use personal information for purposes unrelated to the
+            services disclosed in this policy without an appropriate legal
+            basis.
+          </p>
+        </section>
+
+        <section class="policy-section" id="section-4">
+          <h2>
+            <span class="num">4.</span> LinkedIn Integration and Data Protection
+          </h2>
+          <p>
+            AgentHub may integrate with LinkedIn using LinkedIn's official APIs
+            and authentication services.
+          </p>
+          <p>
+            Our use of LinkedIn information is subject to LinkedIn's API Terms
+            of Use, applicable developer documentation, and other applicable
+            LinkedIn policies.
+          </p>
+
+          <h3>4.1 User Authorization and Consent</h3>
+          <p>
+            Before AgentHub accesses LinkedIn information, users must complete
+            LinkedIn's authorization process.
+          </p>
+          <p>Users will be informed about:</p>
+          <ul>
+            <li>The categories of LinkedIn information requested.</li>
+            <li>The purpose for accessing the information.</li>
+            <li>How the information will be used.</li>
+            <li>Whether and when information may be accessed again.</li>
+            <li>Whether information will be disclosed to service providers.</li>
+            <li>How to withdraw authorization.</li>
+            <li>How to request deletion of their information.</li>
+          </ul>
+          <p>
+            Authorization must be voluntary and provided through a clear
+            affirmative action.
+          </p>
+          <p>
+            Users may decline authorization. Declining or withdrawing
+            authorization may prevent certain LinkedIn-dependent features from
+            functioning.
+          </p>
+
+          <h3>4.2 Limited Data Access</h3>
+          <p>
+            AgentHub accesses only the LinkedIn information necessary for the
+            functionality authorized by the user and permitted by LinkedIn.
+          </p>
+          <p>We do not:</p>
+          <ul>
+            <li>Request LinkedIn passwords.</li>
+            <li>Access private LinkedIn information without authorization.</li>
+            <li>
+              Scrape LinkedIn profiles or collect information outside permitted
+              API access.
+            </li>
+            <li>Circumvent LinkedIn's API restrictions or access controls.</li>
+            <li>Access LinkedIn information beyond the permissions granted.</li>
+            <li>
+              Use unauthorized methods to retrieve LinkedIn member information.
+            </li>
+          </ul>
+
+          <h3>4.3 Data Usage Restrictions</h3>
+          <p>
+            LinkedIn information accessed through AgentHub is used only for the
+            functionality disclosed to and authorized by the user.
+          </p>
+          <p>We do not:</p>
+          <ul>
+            <li>Sell LinkedIn member information.</li>
+            <li>
+              Rent or commercially distribute LinkedIn member information.
+            </li>
+            <li>Use LinkedIn information for unrelated advertising.</li>
+            <li>
+              Use LinkedIn information to build unauthorized advertising
+              profiles.
+            </li>
+            <li>Transfer LinkedIn information to unrelated third parties.</li>
+            <li>Use LinkedIn information for unrelated AI model training.</li>
+            <li>
+              Combine LinkedIn information with external datasets in ways
+              prohibited by LinkedIn.
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
